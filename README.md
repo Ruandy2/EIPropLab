@@ -1,8 +1,9 @@
 # Electroimpact Propulsion Lab — installable app
 
-An interactive 3D explainer of direct-drive, geared and unducted (open-fan) turbofan engines,
+An interactive 3D explainer of direct-drive, geared and unducted (open-fan) turbofan engines and a
+turbine-powered helicopter drivetrain (UH-60 Black Hawk class, with a composite airframe),
 opening on a map of where Automated Fiber Placement (AFP) is used to make them.
-Built from EI.Propulsion.Lab.html.
+Built from EI.Propulsion.LabR2.html.
 
 This folder is a self-contained Progressive Web App (PWA): no server code, no database, and no internet
 needed to run it after the first visit.
@@ -33,11 +34,11 @@ and the AFP video); they open in the browser and need an internet connection.
 After the first visit the app works offline.
 
 ## Updating an earlier install
-If the earlier Turbofan or EI Turbo app is already hosted, replace the files at the same address with this folder.
+If an earlier version (Turbofan, EI Turbo or the first Propulsion Lab) is already hosted, replace the files at the same address with this folder.
 Installed copies pick up the new version the next time they are opened while online
-(this version uses the offline cache name `ei-propulsion-lab-v2`; the old cache is deleted automatically).
+(this version uses the offline cache name `ei-propulsion-lab-v3`; the old cache is deleted automatically).
 Some devices keep showing the old app name or icon until the app is removed and installed again.
-For future updates, replace `index.html` and change `CACHE` in `sw.js` to a new value (for example `ei-propulsion-lab-v3`).
+For future updates, replace `index.html` and change `CACHE` in `sw.js` to a new value (for example `ei-propulsion-lab-v4`).
 
 ## Notes
 - The app icon (design A2) and the mark in the top-left corner use the Electroimpact hammer-and-bolt mark without its lettering.
