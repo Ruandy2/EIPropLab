@@ -1,7 +1,7 @@
 {
   "name": "Electroimpact Propulsion Lab",
   "short_name": "EI Prop Lab",
-  "description": "Interactive 3D explainer of direct-drive, geared and unducted (open-fan) turbofan engines and a turbine-powered helicopter drivetrain, with a map of where Automated Fiber Placement (AFP) is used to make them.",
+  "description": "Interactive 3D explainer of direct-drive, geared and unducted (open-fan) turbofan engines and a turbine-powered helicopter drivetrain, with VR and passthrough modes for Meta Quest and a map of where Automated Fiber Placement (AFP) is used to make them.",
   "id": "./",
   "start_url": "./",
   "scope": "./",

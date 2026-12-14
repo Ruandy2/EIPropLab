@@ -1,9 +1,9 @@
 # Electroimpact Propulsion Lab — installable app
 
 An interactive 3D explainer of direct-drive, geared and unducted (open-fan) turbofan engines and a
-turbine-powered helicopter drivetrain (UH-60 Black Hawk class, with a composite airframe),
+turbine-powered helicopter drivetrain (UH-60 Black Hawk class, with a composite airframe), viewable in VR and passthrough on Meta Quest 3 / 3S,
 opening on a map of where Automated Fiber Placement (AFP) is used to make them.
-Built from EI.Propulsion.LabR2.html.
+Built from EI.Propulsion.LabR3.html.
 
 This folder is a self-contained Progressive Web App (PWA): no server code, no database, and no internet
 needed to run it after the first visit.
@@ -33,12 +33,29 @@ and the AFP video); they open in the browser and need an internet connection.
 
 After the first visit the app works offline.
 
+## Meta Quest 3 / 3S (VR, tabletop, life-size and passthrough)
+1. Host this folder over **HTTPS** (GitHub Pages is fine). VR does not start from a file opened on the headset.
+2. On the headset, open the address in **Meta Quest Browser** and bookmark it.
+3. Press **Enter VR** (headset icon in the top-right toolbar, or on the start screen), or **Passthrough** to see the model in your room.
+   In passthrough, look at a table or the floor until a ring appears, then pull the trigger (or pinch) to place the model.
+4. Use the floating panel to change machine, step through the tour, switch Tabletop / Life-size, and use the tools.
+
+| Control | Does |
+|---|---|
+| Trigger or pinch | Press a panel button; select a part (pointing at a part shows its name) |
+| Trigger-drag on the model, or grip | Move the model (grip and twist also turns it) |
+| Both grips | Scale and turn the model |
+| Left thumbstick | Walk · Right thumbstick: snap turn left / right, up / down |
+| A / X | Next / previous tour step · B / Y: bring the panel back / show or hide it |
+
+The headset view leaves out the desktop glow (bloom) effect to keep the frame rate up.
+
 ## Updating an earlier install
 If an earlier version (Turbofan, EI Turbo or the first Propulsion Lab) is already hosted, replace the files at the same address with this folder.
 Installed copies pick up the new version the next time they are opened while online
-(this version uses the offline cache name `ei-propulsion-lab-v3`; the old cache is deleted automatically).
+(this version uses the offline cache name `ei-propulsion-lab-v4`; the old cache is deleted automatically).
 Some devices keep showing the old app name or icon until the app is removed and installed again.
-For future updates, replace `index.html` and change `CACHE` in `sw.js` to a new value (for example `ei-propulsion-lab-v4`).
+For future updates, replace `index.html` and change `CACHE` in `sw.js` to a new value (for example `ei-propulsion-lab-v5`).
 
 ## Notes
 - The app icon (design A2) and the mark in the top-left corner use the Electroimpact hammer-and-bolt mark without its lettering.

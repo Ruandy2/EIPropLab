@@ -1,5 +1,5 @@
 // Offline support: caches the whole app on first visit, then serves it from the device.
-const CACHE = 'ei-propulsion-lab-v3';
+const CACHE = 'ei-propulsion-lab-v4';
 const FILES = [
   "./",
   "index.html",
