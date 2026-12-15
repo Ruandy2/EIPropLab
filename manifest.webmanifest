@@ -1,0 +1,36 @@
+{
+  "name": "Electroimpact Propulsion Lab",
+  "short_name": "EI Prop Lab",
+  "description": "Interactive 3D explainer of a direct-drive turbofan, geared turbofan, unducted turbofan and turbine powered helicopter, with voice narration, VR and passthrough for Meta Quest, and a map of where Automated Fiber Placement (AFP) is used.",
+  "id": "./",
+  "start_url": "./EI.Propulsion.Lab.R4.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#04060a",
+  "theme_color": "#04060a",
+  "categories": [
+    "education",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
