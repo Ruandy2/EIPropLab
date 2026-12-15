@@ -1,40 +1,31 @@
-# Electroimpact Propulsion Lab — R4
+# Turbofan — installable app
 
-An interactive 3D explainer of four propulsion systems. It covers the Direct-Drive Turbofan, Geared Turbofan, Unducted Turbofan and Turbine Powered Helicopter, and shows where Automated Fiber Placement (AFP) fits on each one. R4 adds voice narration.
+An interactive 3D explainer of direct-drive and geared turbofan engines.
+This folder is a self-contained Progressive Web App (PWA): no server code, no database, no internet needed after the first visit.
 
-## Run it
+## For IT: hosting
+1. Copy this whole folder, unchanged, to any static web host served over **HTTPS**
+   (Azure Static Web Apps, Azure Storage static website, IIS, an intranet web server, GitHub Pages, Netlify).
+2. Make sure the server sends `.webmanifest` files as `application/manifest+json`
+   and `.js` files as `application/javascript` (most hosts already do).
+3. Open the address in a browser and confirm the engine loads.
 
-1. Unzip the whole folder. Keep the files together, because the page finds them with relative paths.
-2. Double-click **EI.Propulsion.Lab.R4.html**. It opens in Chrome, Edge, Firefox or Safari.
-3. Pick a machine on the start screen.
+Nothing else is needed. The 3D library (Three.js 0.186.1, MIT licence) is included under `vendor/`,
+so the app makes no calls to outside websites.
 
-You need an internet connection the first time, because the page loads its 3D library (Three.js 0.186.1) from cdn.jsdelivr.net.
-
-## Voice narration
-
-- To turn narration on or off, use the **Narration On / Off** button at the bottom left, or press **N**.
-- Narration starts **off** on a PC or phone and **on** in VR and passthrough. Inside the headset, use the **Narration** button at the top of the floating panel.
-- The voice reads the explainer box you are looking at: each guided step's title and caption, or the part you clicked in free-explore mode.
-- It stops and restarts cleanly when you use Next or Previous, choose another part, change the engine type or turn narration off. During auto-play, the tour waits for the voice to finish before it moves on.
-- Recorded clips use the Cora neural voice. They are in `audio/`, and each file is named with a short code for its line of text.
-- Any line without a clip is read by the browser's built-in voice. The app picks Cora if the device has it; otherwise it picks the closest natural-sounding English female voice.
-- The first time narration plays, the browser may ask for one click to allow sound.
-
-## What's in the folder
-
-| Path | Contents |
+## Installing it
+| Device | How |
 |---|---|
-| `EI.Propulsion.Lab.R4.html` | The application. Open this file. |
-| `audio/` | Recorded Cora narration clips (MP3). |
-| `assets/INVERSER.TTF` | Title font. Loaded by relative path; a backup copy is embedded in the page. |
-| `assets/ei-logo-white.png`, `assets/ei-mark-white.png`, `assets/EI_Sharp_Logo_White_On_Black.jpg` | Electroimpact logo and hammer-and-bolt mark. Copies are embedded in the page, because the VR panel draws them on a canvas, which a browser does not allow from local files. |
-| `assets/icon-32.png`, `assets/icon-192.png`, `assets/apple-touch-icon.png` | App and browser-tab icons. |
+| Windows (Edge or Chrome) | Open the address → click the **Install app** icon in the address bar (or menu → Apps → Install). It appears in the Start menu and can be pinned to the taskbar. |
+| Android (Chrome) | Open the address → menu ⋮ → **Install app** / **Add to Home screen**. |
+| iPhone / iPad (Safari) | Open the address → **Share** → **Add to Home Screen**. |
 
-## VR on Meta Quest 3 / 3S
+After the first visit the app works offline.
 
-WebXR needs a secure web address (https). A file opened from disk cannot start VR. Host this folder on any https web server, such as GitHub Pages, and open it in the Quest Browser. Then choose **Enter VR** or **Passthrough**.
+## Updating
+Replace `index.html` and change `CACHE = 'turbofan-v1'` in `sw.js` to a new value (for example `turbofan-v2`)
+so installed copies pick up the change.
 
-## Notes
-
-- Figures labelled *illustrative* or *approximate* are simplified for teaching.
-- Before you share this outside Electroimpact, check the INVERSER font licence and get Marketing approval for the logo.
+## Note
+Opening `index.html` directly from a disk or OneDrive will not offer installation and will not load the 3D view
+(browsers block local module files). It must be served from a web address.
