@@ -37,7 +37,7 @@ Replace the files in the repository with the new folder. Each package uses its o
 - Turn it on or off with the **Narration On / Off** button, or press **N**. In the headset, use the **Narration** button at the top of the floating panel.
 - It starts **off** on a PC or phone and **on** in VR and passthrough.
 - It reads the explainer box you are looking at: each guided step's title and caption, or the part you clicked in free-explore mode. It stops and restarts cleanly on Next / Previous, a new part, a new engine type, or when turned off. During auto-play, the tour waits for the voice to finish.
-- This package holds 40 recorded clips in the Cora neural voice (`audio/`, each file named by a short code for its line). Any line without a clip is read by the browser's built-in voice, choosing Cora if available, otherwise the closest natural-sounding English female voice.
+- This package holds 171 recorded clips in the Cora neural voice (`audio/`, each file named by a short code for its line). Any line without a clip is read by the browser's built-in voice, choosing Cora if available, otherwise the closest natural-sounding English female voice.
 - The first time narration plays, the browser may need one click to allow sound.
 
 ## What's in the folder
